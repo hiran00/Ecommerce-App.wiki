@@ -11,3 +11,22 @@
 * 28229 UHS Perera -> Category Page & Product Pages
 * 28750 WMVR Wijethunga -> Category Page & Product Pages
 * 28709 RDP Ramanayaka -> Category Page & Product Pages
+
+
+## Technologies Used
+
+### Front-End Development:
+* HTML
+* CSS
+* Bootstrap
+
+### Back-End Development:
+* Java
+* JDBC
+* Servlet
+* JSP
+
+### Database: 
+* MySQL
+
+
