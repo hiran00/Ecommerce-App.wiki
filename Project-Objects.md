@@ -1,4 +1,4 @@
-## Project Objects
+# Project Objects
 
 Our goal with the Mobile Retail Shop web application is to provide users with a seamless and 
 intuitive shopping experience for purchasing mobile phones online. Key objectives of the project 
