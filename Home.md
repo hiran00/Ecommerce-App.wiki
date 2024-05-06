@@ -28,5 +28,3 @@
 
 ### Database: 
 * MySQL
-
-
